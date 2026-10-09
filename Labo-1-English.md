@@ -15,7 +15,7 @@ Every value derives from the group number (GID = 28).
 
 ## Current state of the infrastructure
 
-&#91;embedded content: network diagram · 3 layer 2 zones in use, 1 VLAN\]
+<img width="1520" height="1112" alt="image" src="https://github.com/user-attachments/assets/b86e3a0f-4a20-4987-a5c2-a569aef92b98" />
 
 ### Layer 2 zones
 
