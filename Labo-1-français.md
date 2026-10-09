@@ -15,7 +15,7 @@ Toutes les valeurs dérivent du numéro de groupe (GID = 28).
 
 ## État de l'infrastructure
 
-&#91;embedded content: schéma réseau · 3 zones L2 utilisées, 1 VLAN\]
+<img width="1520" height="1112" alt="image" src="https://github.com/user-attachments/assets/2ca79dcc-3df3-405f-95cc-df3c25ed0980" />
 
 ### Zones L2
 
