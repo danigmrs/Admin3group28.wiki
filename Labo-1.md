@@ -1,6 +1,6 @@
 # Labo 1 — Installation et configuration de Proxmox et pfSense
 
-**Auteurs :** Daniel Guimaraes  
+**Auteur :** Daniel Guimaraes  
 **Groupe :** 28 
 
 Oct 9, 2026
