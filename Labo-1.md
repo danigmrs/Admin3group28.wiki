@@ -1,6 +1,6 @@
 # Labo 1 — Installation et configuration de Proxmox et pfSense
 
-**Auteurs :** à compléter — nom et prénom de chaque étudiant **Groupe :** 28 · EPHEC TI · Network administration
+**Auteurs :** Daniel Guimaraes **Groupe :** 28 
 
 Oct 9, 2026
 
