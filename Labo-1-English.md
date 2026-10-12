@@ -1,6 +1,6 @@
 # Lab 1 — Proxmox and pfSense installation and configuration
 
-**Author:** Daniel Guimaraes, Emilien Henskens  
+**Authors:** Daniel Guimaraes, Emilien Henskens  
 **Group:** 28 
 
 Oct 9, 2026
