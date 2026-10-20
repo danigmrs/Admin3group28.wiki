@@ -16,32 +16,7 @@
 </ul>
 <p>The firewall and both hypervisors are themselves VMs hosted on the EPHEC physical hypervisor <strong>hyp-06</strong> (interface: <code>https://hyp-01.lab.ephec-ti.be</code>, user <code>stu28</code>).</p>
 <h3>1.2 Network diagram</h3>
-<pre><code>                         Internet
-                            |
-                       [fwnu0001]
-                            | stuWan (172.31.90.0/24)
-                            | .28
-                     +--------------+
-                     |  fwns2801    |  MGM .228
-     stuMgm ---------|  (pfSense)   |------------------------------+
-  172.31.80.0/24     +--------------+                              |
-        |                   | stuVmNet - VLAN 280                  |
-        |                   | 10.28.0.254 (gateway + DHCP)         |
-        |                   |                                      |
-        |      +------------+-------------+                        |
-        |      |                          |                        |
-   .28  |  +---+-------------+     +------+----------+    .128     |
-        +--|    hyps2801     |     |    hyps2802     |-------------+
-           |  VM 100 (Labo1) |     |  VM 101 (Labo2) |
-           +--+----------+---+     +---+---------+---+
-              |          |             |         |
-   stuMig     | .28      |   .128      |         |
-   10.250.1.0/24 --------+-------------+         |
-              |   (Corosync + migrations)        |
-   stuSan     | .28                        .128  |
-   10.250.0.0/24 (MTU 9000) -----------------------------&gt; iSCSI portal
-                                                          10.250.0.206
-</code></pre>
+<img width="2880" height="2100" alt="image" src="https://github.com/user-attachments/assets/1ac1c77c-105e-4b04-8f0c-92d7986e27a3" />
 <h3>1.3 Addressing plan</h3>
 
 Device | Network / Bridge | Address | Notes
