@@ -17,32 +17,7 @@ Date de réalisation :</strong> <em>20/10/26</em></p>
 </ul>
 <p>Le firewall et les deux hyperviseurs sont eux-mêmes des VMs hébergées sur l'hyperviseur physique de l'EPHEC <strong>hyp-06</strong> (interface : <code>https://hyp-01.lab.ephec-ti.be</code>, utilisateur <code>stu28</code>).</p>
 <h3>1.2 Schéma réseau</h3>
-<pre><code>                         Internet
-                            |
-                       [fwnu0001]
-                            | stuWan (172.31.90.0/24)
-                            | .28
-                     +--------------+
-                     |  fwns2801    |  MGM .228
-     stuMgm ---------|  (pfSense)   |------------------------------+
-  172.31.80.0/24     +--------------+                              |
-        |                   | stuVmNet - VLAN 280                  |
-        |                   | 10.28.0.254 (passerelle + DHCP)      |
-        |                   |                                      |
-        |      +------------+-------------+                        |
-        |      |                          |                        |
-   .28  |  +---+-------------+     +------+----------+    .128     |
-        +--|    hyps2801     |     |    hyps2802     |-------------+
-           |  VM 100 (Labo1) |     |  VM 101 (Labo2) |
-           +--+----------+---+     +---+---------+---+
-              |          |             |         |
-   stuMig     | .28      |   .128      |         |
-   10.250.1.0/24 --------+-------------+         |
-              |   (Corosync + migrations)        |
-   stuSan     | .28                        .128  |
-   10.250.0.0/24 (MTU 9000) -----------------------------&gt; Portail iSCSI
-                                                          10.250.0.206
-</code></pre>
+<img width="2880" height="2100" alt="image" src="https://github.com/user-attachments/assets/4961a2c8-dafa-489d-bd89-482a13bbd73a" />
 <h3>1.3 Plan d'adressage</h3>
 
 Équipement | Réseau / Bridge | Adresse | Remarque
