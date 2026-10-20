@@ -1,7 +1,7 @@
 <html>
 <body>
 <!--StartFragment--><html><head></head><body><h1>Lab 2 – Clustering and SAN (Group 28)</h1>
-<p><strong>Students:</strong> <em>Daniel Guimaraes</em> <br> <em>Emilien Henskens</em> <br>
+<p><strong>Students:</strong> <br><em>Daniel Guimaraes</em> <br> <em>Emilien Henskens</em> <br>
 <strong>Group:</strong> 28 <br>
 <strong>Date:</strong> <em>20/10/26</em></p>
 <hr>
