@@ -2,7 +2,7 @@
  
 **Auteurs :** Daniel GUIMARAES · Emiliens HENSKENS · **Rédigé le :** 07/12/2026
  
-Retour à la [documentation de l'infrastructure](Lab5-SNMP-LibreNMS-Group28).
+Retour à la [documentation de l'infrastructure](https://github.com/danigmrs/Admin3group28/wiki/Labo-5-Supervision-SNMP-(fran%C3%A7ais)).
  
 ---
  
