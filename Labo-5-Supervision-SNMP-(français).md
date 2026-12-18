@@ -4,7 +4,7 @@
  
 **Objectif :** installer un serveur de supervision **LibreNMS** dans l'infrastructure du groupe 28 (pfSense + cluster Proxmox `cluster-28` + SAN), puis superviser les deux hyperviseurs **hyps2801** et **hyps2802** en **SNMP** (v2c et v3).
  
-Ce document décrit d'abord l'**état final** de l'infrastructure (section 1), puis les **procédures** pour la reproduire (sections 2 à 8), et enfin les **problèmes rencontrés** (section 9). La synthèse théorique sur SNMP se trouve sur la page [Synthèse SNMP](Lab5-Synthese-SNMP).
+Ce document décrit d'abord l'**état final** de l'infrastructure (section 1), puis les **procédures** pour la reproduire (sections 2 à 8), et enfin les **problèmes rencontrés** (section 9). La synthèse théorique sur SNMP se trouve sur la page [Synthèse SNMP](Synthese SNMP (français)).
 
 ---
  
