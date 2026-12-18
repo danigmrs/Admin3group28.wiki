@@ -450,5 +450,5 @@ Le fichier est récupéré sur **dc2801** (`scp root@172.31.80.28:/root/snmp-lab
  
 ## 10. Synthèse SNMP, bibliographie et utilisation de l'IA
  
-Voir la page [Synthèse SNMP](Lab5-Synthese-SNMP).
+Voir la page [Synthèse SNMP](https://github.com/danigmrs/Admin3group28/wiki/Synth%C3%A8se-SNMP-(fran%C3%A7ais)).
  
